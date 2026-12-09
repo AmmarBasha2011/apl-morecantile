@@ -1,20 +1,20 @@
 {
-  "name": "morecantile",
-  "package": "morecantile",
-  "version": "1.0.0",
-  "title": "مكتبة morecantile — مكتبة morecantile للغة APL للغة APL",
-  "description": "مكتبة morecantile للغة APL. كلمات عربية للغة APL تلف حزمة morecantile.",
-  "entry": "morecantile_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "morecantile"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "morecantile"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-morecantile"
+ "name": "morecantile",
+ "package": "morecantile",
+ "version": "1.0.0",
+ "title": "مكتبة morecantile للغة APL",
+ "description": "مكتبة morecantile للغة APL. كلمات عربية للغة APL تلف حزمة morecantile.",
+ "entry": "morecantile_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "morecantile"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "morecantile"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-morecantile"
 }
