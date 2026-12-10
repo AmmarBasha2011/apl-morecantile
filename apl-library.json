@@ -3,7 +3,7 @@
  "package": "morecantile",
  "version": "1.0.0",
  "title": "مكتبة morecantile للغة APL",
- "description": "مكتبة morecantile للغة APL. كلمات عربية للغة APL تلف حزمة morecantile.",
+ "description": "بناء شبكات بلاطات الخرائط واستخدامها بأسماء عربية: تسجيل المجموعات وجلبها.",
  "entry": "morecantile_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
